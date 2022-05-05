@@ -82,7 +82,7 @@ ping 30.1.1.1
 
 </details>
 
-# Dinamic discovering
+# Dynamic discovering
 
 <details>
 ## Configuration of routers
