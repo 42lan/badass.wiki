@@ -1,4 +1,4 @@
-Download and install [Xubuntu](https://xubuntu.org/) and [GNS3](https://gns3.com/) by running the script `run.sh` located in `p1`
+Download and install [Xubuntu](https://xubuntu.org/) and [GNS3](https://gns3.com/) by running the script `run.sh` located in `p1/` folder
 ```shell
 ./p1/run.sh
 ```
