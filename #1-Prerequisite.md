@@ -1,3 +1,4 @@
+# Virtual Machine Xubuntu
 Download and install [Xubuntu](https://xubuntu.org/)
 ```shell
 export XUBUNTU_RELEASE=22.04
@@ -27,6 +28,7 @@ VM > Settings > Display > Screen > Video Memory > 128 MB
 ```
 </details>
 
+# Installation of required software
 Once the VM is configured, run the script `run.sh` located in `p1/` folder to install GNS3 and Docker.
 ```shell
 ./p1/run.sh
