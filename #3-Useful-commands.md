@@ -9,3 +9,7 @@ write memory
 ```
 show running-config
 ```
+## Show list of running daemons
+```
+show daemons
+```
