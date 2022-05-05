@@ -18,3 +18,9 @@ show daemons
 show ip bgp
 show ip ospf
 ```
+
+# Host configuration
+## Set IP address to the host
+```shell
+ip addr add 192.168.1.1/24 dev eth0
+```
