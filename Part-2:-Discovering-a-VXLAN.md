@@ -1,12 +1,18 @@
-# Import the `p2` project
+# Import & start
+<details>
+<summary>Import the p2 project</summary>
+
 ```
 GNS3 > File > Import portable project
 ```
+</details>
+<details>
+<summary>Start all nodes in the Control tab</summary>
 
-Start all nodes in the Control tab
 ```
 GNS3 > Control > Start/Resume all nodes
 ```
+</details>
 
 # Static discovering
 
