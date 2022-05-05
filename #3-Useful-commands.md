@@ -5,3 +5,7 @@ By default save into `/etc/frr/frr.conf`
 ```
 write memory
 ```
+## View the current operating configuration
+```
+show running-config
+```
