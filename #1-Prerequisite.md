@@ -1,12 +1,6 @@
-Download and install [Xubuntu](https://xubuntu.org/).
+Download and install [Xubuntu](https://xubuntu.org/) and [GNS3](https://gns3.com/) using the script `run.sh`.
 ```shell
-export XUBUNTU_RELEASE=22.04
-curl -LO http://ftp.free.fr/mirrors/ftp.xubuntu.com/releases/${XUBUNTU_RELEASE}/release/xubuntu-${XUBUNTU_RELEASE}-desktop-amd64.iso
-curl -LO http://ftp.free.fr/mirrors/ftp.xubuntu.com/releases/${XUBUNTU_RELEASE}/release/SHA256SUMS
-```
-
-Download and install [GNS3](https://gns3.com/).
-```shell
+./p1/run.sh
 ```
 
 Modify console terminal
