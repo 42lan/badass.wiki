@@ -8,7 +8,7 @@ Start all nodes in the Control tab
 GNS3 > Control > Start/Resume all nodes
 ```
 
-# VXLAN Static discovering
+# Static discovering
 
 <details>
 <summary>Configuration of routers</summary>
@@ -76,7 +76,7 @@ ping 30.1.1.1
 
 </details>
 
-# VXLAN Dinamic discovering
+# Dinamic discovering
 
 <details>
 ## Configuration of routers
