@@ -90,3 +90,9 @@ ping 30.1.1.1
 
 ***
 **VNI** - Virtual Network Identifier
+
+
+***
+```shell
+for i in $(docker ps -q); do echo "$i: $(docker exec $i hostname)"; done
+```
