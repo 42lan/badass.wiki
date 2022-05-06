@@ -18,6 +18,9 @@ GNS3 > Control > Start/Resume all nodes
 
 # Configuration of hosts
 
+<details>
+<summary>View details</summary>
+> 
 > <details>
 > <summary>host_sucho-1</summary>
 > 
@@ -36,6 +39,7 @@ GNS3 > Control > Start/Resume all nodes
 > ip address show eth1
 > ```
 > </details>
+</details>
 
 # Configuration of routers
 Once all nodes are up, run auxiliary console on both routers `router_sucho-1` and `router_sucho-2`.
