@@ -113,9 +113,45 @@ Once all nodes are up, run auxiliary console on both routers `router_sucho-1` an
 
 > <details>
 > <summary>router_sucho-1</summary>
+> 
+> Attribute and IP address to `eth0` interface of the `router_sucho-1`
+> ```shell
+> ip address add 10.1.1.1/24 dev eth0
+> ```
 > </details>
 > <details>
 > <summary>router_sucho-2</summary>
+> 
+> Attribute and IP address to `eth0` interface of the `router_sucho-2`
+> ```shell
+> ip address add 10.1.1.2/24 dev eth0
+> ```
+> </details>
+> <details>
+> <summary>On both routers router_sucho-1 and router_sucho-2</summary>
+>
+> Create VLAN with ID/VNI `10` named `vxlan10` on `router_sucho-1` with multicast group ID address and bring it up
+> ```shell
+> ip link add name vxlan10 type vxlan id 10 dev eth0 group 239.1.1.1 dstport 4789
+> ip link set dev vxlan10 up
+> ```
+> Create bridge interface named `br0` of type `bridge`, bring it up and check if it has `UP` status
+> ```shell
+> ip link add br0 type bridge
+> ip link set dev br0 up
+> ip link show br0
+> ```
+> Add `eth1` and `vxlan10` interfaces to `br0`
+> ```shell
+> brctl addif br0 eth1
+> brctl addif br0 vxlan10
+> brctl show br0
+> ```
+> Then, check that `eth1` and `vxlan10` interfaces is part of bridge `br0`
+> ```shell
+> ip link show eth1
+> ip link show vxlan10
+> ```
 > </details>
 </details>
 
