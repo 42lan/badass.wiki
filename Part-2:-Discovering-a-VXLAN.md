@@ -51,10 +51,9 @@ Once all nodes are up, run auxiliary console on both routers `router_sucho-1` an
 > ```shell
 > ip address add 10.1.1.1/24 dev eth0
 > ```
-> Create VLAN with ID/VNI `10` named `vxlan10` on `router_sucho-1`, attribute to it an IP address and bring it up
+> Create VLAN with ID/VNI `10` named `vxlan10` on `router_sucho-1` and bring it up
 > ```shell
 > ip link add name vxlan10 type vxlan id 10 dev eth0 local 10.1.1.1 remote 10.1.1.2 dstport 4789
-> ip address add 20.1.1.1/24 dev vxlan10
 > ip link set dev vxlan10 up
 > ```
 > Create bridge interface named `br0` of type `bridge`, bring it up and check if it has `UP` status
@@ -82,10 +81,9 @@ Once all nodes are up, run auxiliary console on both routers `router_sucho-1` an
 > ```shell
 > ip address add 10.1.1.2/24 dev eth0
 > ```
-> Create VLAN with ID/VNI `10` named `vxlan10` on `router_sucho-2`, attribute to it an IP address and bring it up
+> Create VLAN with ID/VNI `10` named `vxlan10` on `router_sucho-2` and bring it up
 > ```shell
 > ip link add name vxlan10 type vxlan id 10 dev eth0 local 10.1.1.2 remote 10.1.1.1 dstport 4789
-> ip address add 20.1.1.2/24 dev vxlan10
 > ip link set dev vxlan10 up
 > ```
 > Create bridge interface named `br0` of type `bridge`, bring it up and check if it has `UP` status
