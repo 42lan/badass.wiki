@@ -38,4 +38,5 @@ sudo apt-get install gcc make perl
 2. run `/media/VBox_GAs_6.1.-32/autorun.sh`
 
 ## For sharing clipboards
+On VirtualBox Window:
 - `Devices > Shared Clipboard > at your choice`
