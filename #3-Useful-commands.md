@@ -34,5 +34,5 @@ sudo apt-get install gcc make perl
 ```
 - Install prerequisite packages first, then install Guest Additions.
 ## For VirtualBox Guest Additions
-- 1.`Insert Guest Addition CD Image` on `Devices`
-- 2. run `/media/VBox_GAs_6.1.-32/autorun.sh`
+1. `Insert Guest Addition CD Image` on `Devices`
+2. run `/media/VBox_GAs_6.1.-32/autorun.sh`
