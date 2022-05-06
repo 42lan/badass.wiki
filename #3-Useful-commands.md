@@ -15,6 +15,9 @@ show daemons
 ```
 ## Show BGP/OSPF information
 ```vtysh
+
+# VirtualBox Guest Additions
+
 show ip bgp
 show ip ospf
 ```
@@ -24,3 +27,12 @@ show ip ospf
 ```shell
 ip addr add 192.168.1.1/24 dev eth0
 ```
+
+# VirtualBox Guest Additions
+```
+sudo apt-get install gcc make perl
+```
+- Install prerequisite packages first, then install Guest Additions.
+## For VirtualBox Guest Additions
+- 1.`Insert Guest Addition CD Image` on `Devices`
+- 2. run `/media/VBox_GAs_6.1.-32/autorun.sh`
