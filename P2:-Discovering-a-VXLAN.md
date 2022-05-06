@@ -20,7 +20,7 @@ GNS3 > Control > Start/Resume all nodes
 
 <details>
 <summary>View details</summary>
-> 
+
 > <details>
 > <summary>host_sucho-1</summary>
 > 
