@@ -67,4 +67,6 @@ cd badass
 ```
 
 Modify console terminal in GNS3 to interact with containers through command line
-> GNS3 > Edit > Preferences > General > Console applications > Console settings > Edit > Xfce4 Terminal
+```
+GNS3 > Edit > Preferences > General > Console applications > Console settings > Edit > Xfce4 Terminal
+```
