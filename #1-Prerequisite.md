@@ -36,7 +36,7 @@ VM > Network > Adapter 1 > Advanced > Port Forwarding > ssh:TCP::4242::22
 ## Prerequisite packages
 Install prerequisite packages first, then install Guest Additions.
 ```shell
-sudo apt-get install gcc make perl
+sudo apt-get install -y gcc make perl
 ```
 
 ## Install VirtualBox Guest Additions
