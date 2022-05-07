@@ -1,3 +1,2 @@
-```
-42 | 2022 | BADASS [wefa](https://github.com/42lan/badass/wiki/_Footer/_edit)| [sucho](https://github.com/sungyongcho) & [amalsago](https://github.com/42lan)
-```
+
+42 | 2022 | BADASS | [sucho](https://github.com/sungyongcho) & [amalsago](https://github.com/42lan)
