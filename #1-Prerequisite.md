@@ -28,7 +28,7 @@ VM > Settings > Display > Screen > Video Memory > 128 MB
 # Prerequisite packages
 Install prerequisite packages
 ```shell
-sudo apt-get install -y gcc make openssh-server perl
+sudo apt-get install -y gcc git make openssh-server perl
 ```
 
 # Enable port forwarding
@@ -61,6 +61,8 @@ VM > View > Virtual Screen 1 > Scale to 100%
 # Installation of required software
 Once the VM is configured, run the script `run.sh` located in root directory to install prerequisites for this project: **GNS3** and **Docker**
 ```shell
+git clone https://github.com/42lan/badass
+cd badass
 ./run.sh
 ```
 
