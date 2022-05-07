@@ -29,14 +29,16 @@ ip addr add 192.168.1.1/24 dev eth0
 ```
 
 # VirtualBox Guest Additions
+Install prerequisite packages first, then install Guest Additions.
 ```shell
 sudo apt-get install gcc make perl
 ```
-- Install prerequisite packages first, then install Guest Additions.
-## For VirtualBox Guest Additions
-1. `Insert Guest Addition CD Image` on `Devices`
-2. run `/media/VBox_GAs_6.1.-32/autorun.sh`
 
-## For sharing clipboards
-On VirtualBox Window:
-- `Devices > Shared Clipboard > at your choice`
+## Install VirtualBox Guest Additions
+1. Insert **Guest Addition CD Image** on `Devices` tab
+2. Run `/media/VBox_GAs_6.1.-32/autorun.sh`
+
+## Enable shared clipboard
+```
+Devices > Shared Clipboard > Bidirectional
+```
