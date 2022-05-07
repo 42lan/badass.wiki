@@ -26,6 +26,12 @@ VM > Settings > Display > Screen > Video Memory > 128 MB
 ```
 </details>
 
+# Enable port forwarding
+```
+VM > Network > Adapter 1 > Attached to > NAT
+VM > Network > Adapter 1 > Advanced > Port Forwarding > 4242:22
+```
+
 # VirtualBox Guest Additions
 ## Prerequisite packages
 Install prerequisite packages first, then install Guest Additions.
