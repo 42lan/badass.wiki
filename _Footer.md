@@ -1,1 +1,1 @@
-sucho and amalsago
+42 | 2022 | BADASS | sucho & amalsago
