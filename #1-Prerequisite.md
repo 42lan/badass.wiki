@@ -41,13 +41,17 @@ VM > Network > Adapter 1 > Advanced > Port Forwarding > ssh:tcp::4242::22
 # VirtualBox Guest Additions
 
 ## Install VirtualBox Guest Additions
-1. Insert **Guest Addition CD Image** on `Devices` tab
-2. Run `/media/VBox_GAs_6.1.-32/autorun.sh`
+Insert **Guest Addition CD Image** on `Devices` tab
+```shell
+sudo /media/badass/VBox_GAs_6.1.32/VBoxLinuxAdditions.run
+sudo reboot
+```
 
 ## Enable shared clipboard
 ```
 VM > Devices > Shared Clipboard > Bidirectional
 ```
+/! Do not scale Virtual screen which may freeze the sessioin 
 
 # Installation of required software
 Once the VM is configured, run the script `run.sh` located in root directory to install prerequisites for this project: **GNS3** and **Docker**
