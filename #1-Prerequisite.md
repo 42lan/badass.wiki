@@ -27,7 +27,7 @@ VM > Settings > Display > Screen > Video Memory > 128 MB
 </details>
 
 # Installation of required software
-Once the VM is configured, run the script `run.sh` located in root directory to install prerequisites for this project: GNS3 and Docker.
+Once the VM is configured, run the script `run.sh` located in root directory to install prerequisites for this project: **GNS3** and **Docker**
 ```shell
 ./run.sh
 ```
