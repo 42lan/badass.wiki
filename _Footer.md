@@ -1,1 +1,1 @@
-42 | 2022 | BADASS | [sucho](https://github.com/sungyongcho) & [amalsago](https://github.com/42lan)
+[42](https://42.fr/) | 2022 | [BADASS](https://github.com/42lan/badass) | [sucho](https://github.com/sungyongcho) & [amalsago](https://github.com/42lan)
