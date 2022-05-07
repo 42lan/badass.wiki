@@ -47,7 +47,9 @@ sudo reboot
 ```
 
 ## Enable shared clipboard
-> VM > Devices > Shared Clipboard > Bidirectional
+```
+VM > Devices > Shared Clipboard > Bidirectional
+```
 
 ## Resize the virtual screen
 /!\ Do not scale Virtual screen (>100%) which may freeze the session
