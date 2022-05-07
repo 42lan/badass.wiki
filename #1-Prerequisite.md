@@ -1,4 +1,4 @@
-# Virtual Machine Xubuntu
+# Installation of virtual machine running Xubuntu
 Download and install [Xubuntu](https://xubuntu.org/)
 ```shell
 curl -LO http://ftp.free.fr/mirrors/ftp.xubuntu.com/releases/22.04/release/xubuntu-22.04-desktop-amd64.iso
