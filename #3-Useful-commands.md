@@ -37,6 +37,7 @@ ip addr add 192.168.1.1/24 dev eth0
 <details>
 <summary>View details</summary>
 
+## Prerequisite packages
 Install prerequisite packages first, then install Guest Additions.
 ```shell
 sudo apt-get install gcc make perl
