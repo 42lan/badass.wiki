@@ -6,7 +6,6 @@ curl -LO http://ftp.free.fr/mirrors/ftp.xubuntu.com/releases/22.04/release/xubun
 Configure the VM to high possible
 <details>
 <summary>1. Base memory</summary>
-
 ```
 VM > Settings > System > Motherboard > Base Memory > 7372 MB
 ```
@@ -37,10 +36,6 @@ sudo apt-get install -y gcc make openssh-server perl
 VM > Network > Adapter 1 > Attached to > NAT
 VM > Network > Adapter 1 > Advanced > Port Forwarding > ssh:tcp::4242::22
 ```
-> VM > Network > Adapter 1 > Attached to > NAT
-> 
-> VM > Network > Adapter 1 > Advanced > Port Forwarding > ssh:tcp::4242::22
-
 
 # VirtualBox Guest Additions
 
@@ -56,9 +51,10 @@ sudo reboot
 
 ## Resize the virtual screen
 /!\ Do not scale Virtual screen (>100%) which may freeze the session
-> VM > View > Virtual Screen 1 > Resize to 1920x1200
-> 
-> VM > View > Virtual Screen 1 > Scale to 100% 
+```
+VM > View > Virtual Screen 1 > Resize to 1920x1200
+VM > View > Virtual Screen 1 > Scale to 100% 
+```
 
 # Installation of required software
 Once the VM is configured, run the script `run.sh` located in root directory to install prerequisites for this project: **GNS3** and **Docker**
