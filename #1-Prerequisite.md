@@ -32,5 +32,5 @@ Once the VM is configured, run the script `run.sh` located in root directory to 
 ./run.sh
 ```
 
-Modify console terminal in GNS3
+Modify console terminal in GNS3 to interact with containers through command line
 > GNS3 > Edit > Preferences > General > Console applications > Console settings > Edit > Xfce4 Terminal
