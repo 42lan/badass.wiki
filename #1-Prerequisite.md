@@ -27,9 +27,6 @@ VM > Settings > Display > Screen > Video Memory > 128 MB
 </details>
 
 # VirtualBox Guest Additions
-<details>
-<summary>View details</summary>
-
 ## Prerequisite packages
 Install prerequisite packages first, then install Guest Additions.
 ```shell
@@ -44,7 +41,6 @@ sudo apt-get install gcc make perl
 ```
 VM > Devices > Shared Clipboard > Bidirectional
 ```
-</details>
 
 # Installation of required software
 Once the VM is configured, run the script `run.sh` located in root directory to install prerequisites for this project: **GNS3** and **Docker**
