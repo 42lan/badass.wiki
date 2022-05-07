@@ -40,5 +40,5 @@ sudo apt-get install gcc make perl
 
 ## Enable shared clipboard
 ```
-Devices > Shared Clipboard > Bidirectional
+VM > Devices > Shared Clipboard > Bidirectional
 ```
