@@ -51,7 +51,7 @@ sudo reboot
 ```
 VM > Devices > Shared Clipboard > Bidirectional
 ```
-/! Do not scale Virtual screen which may freeze the sessioin 
+> /! Do not scale Virtual screen which may freeze the sessioin 
 
 # Installation of required software
 Once the VM is configured, run the script `run.sh` located in root directory to install prerequisites for this project: **GNS3** and **Docker**
