@@ -26,6 +26,12 @@ VM > Settings > Display > Screen > Video Memory > 128 MB
 ```
 </details>
 
+# Prerequisite packages
+Install prerequisite packages
+```shell
+sudo apt-get install -y gcc make openssh-server perl
+```
+
 # Enable port forwarding
 ```
 VM > Network > Adapter 1 > Attached to > NAT
@@ -33,11 +39,6 @@ VM > Network > Adapter 1 > Advanced > Port Forwarding > ssh:tcp::4242::22
 ```
 
 # VirtualBox Guest Additions
-## Prerequisite packages
-Install prerequisite packages first, then install Guest Additions.
-```shell
-sudo apt-get install -y gcc make perl
-```
 
 ## Install VirtualBox Guest Additions
 1. Insert **Guest Addition CD Image** on `Devices` tab
