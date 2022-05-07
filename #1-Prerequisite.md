@@ -29,7 +29,7 @@ VM > Settings > Display > Screen > Video Memory > 128 MB
 # Enable port forwarding
 ```
 VM > Network > Adapter 1 > Attached to > NAT
-VM > Network > Adapter 1 > Advanced > Port Forwarding > ssh:TCP::4242::22
+VM > Network > Adapter 1 > Advanced > Port Forwarding > ssh:tcp::4242::22
 ```
 
 # VirtualBox Guest Additions
