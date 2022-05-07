@@ -28,8 +28,8 @@ show ip ospf
 ip addr add 192.168.1.1/24 dev eth0
 ```
 
-# VirtualBox Guest Additions (for sharing clipboards)
-```
+# VirtualBox Guest Additions
+```shell
 sudo apt-get install gcc make perl
 ```
 - Install prerequisite packages first, then install Guest Additions.
