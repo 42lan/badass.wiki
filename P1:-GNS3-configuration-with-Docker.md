@@ -3,6 +3,10 @@
 cd p1
 ./build_images.sh
 ```
+List Docker images
+```shell
+docker images
+```
 
 # Import GNS3 Project
 <details>
