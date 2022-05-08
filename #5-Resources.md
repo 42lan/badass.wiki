@@ -4,6 +4,6 @@
 4. [Introduction to **FRRouting**](https://youtu.be/NxP9lBvoawE)
 5. [Ahmad Nadeem: GNS3 FRRouting Using Docker Platform](https://www.youtube.com/watch?v=D4nk5VSUelg) _(Which came first: the chicken or the egg?)_
    - [Introduction](https://www.youtube.com/watch?v=D4nk5VSUelg)
-   - [VXLANs](https://www.youtube.com/watch?v=u1ka-S6F9UI)
-   - [GEVPN](https://www.youtube.com/watch?v=Ek7kFDwUJBM)
-6. [Understanding BGP by Viatto](https://youtube.com/playlist?list=PLpEISVZyq1DqA5pgMpek-Lsdb5hUjOaky)
+   - [**VXLANs**](https://www.youtube.com/watch?v=u1ka-S6F9UI)
+   - [**GEVPN**](https://www.youtube.com/watch?v=Ek7kFDwUJBM)
+6. [Understanding **BGP** by Viatto](https://youtube.com/playlist?list=PLpEISVZyq1DqA5pgMpek-Lsdb5hUjOaky)
