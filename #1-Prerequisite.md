@@ -69,7 +69,7 @@ Once the script is executed, logout and login to apply modification on user
 ```shell
 xfce4-session-logout --logout
 ```
-# GNS3
+# GNS3 Configure console terminal
 Modify console terminal in GNS3 to interact with containers through command line
 ```
 GNS3 > Edit > Preferences > General > Console applications > Console settings > Edit > Xfce4 Terminal
