@@ -59,13 +59,16 @@ VM > View > Virtual Screen 1 > Scale to 100%
 ```
 
 # Installation of required software
-Once the VM is configured, run the script `run.sh` located in root directory to install prerequisites for this project: **GNS3** and **Docker**
+Run the script `run.sh` located in root directory to install prerequisites for this project: **GNS3** and **Docker**
 ```shell
 git clone https://github.com/42lan/badass
 cd badass
 ./run.sh
 ```
-
+Once the script is executed, logout and login to apply modification on user
+```shell
+xfce4-session-logout --logout
+```
 Modify console terminal in GNS3 to interact with containers through command line
 ```
 GNS3 > Edit > Preferences > General > Console applications > Console settings > Edit > Xfce4 Terminal
