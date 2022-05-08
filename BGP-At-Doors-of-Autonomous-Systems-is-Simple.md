@@ -1,6 +1,4 @@
-# BGP At Doors of Autonomous Systems is Simple
-
- The purpose of this project is to deepen our knowledge of networking by simulating several networks (VXLAN+BGP-EVPN) in GNS3.
+The purpose of this project is to deepen our knowledge of networking by simulating several networks (VXLAN+BGP-EVPN) in GNS3.
  
 <img width="400px" align="right" alt="badass" src="https://user-images.githubusercontent.com/22397481/166323589-adbf8a5f-acd4-4fa8-90de-89e8acd2a409.jpg">
 
