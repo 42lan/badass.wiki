@@ -1,3 +1,9 @@
+# Pull and build Docker images
+```shell
+cd p1
+./build_images.sh
+```
+
 <details>
 <summary>Import the project</summary>
 
