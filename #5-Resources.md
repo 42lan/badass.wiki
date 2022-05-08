@@ -6,4 +6,4 @@
    - [Introduction](https://www.youtube.com/watch?v=D4nk5VSUelg)
    - [VXLANs](https://www.youtube.com/watch?v=u1ka-S6F9UI)
    - [GEVPN](https://www.youtube.com/watch?v=Ek7kFDwUJBM)
-6. Next
+6. [Understanding BGP by Viatto](https://youtube.com/playlist?list=PLpEISVZyq1DqA5pgMpek-Lsdb5hUjOaky)
