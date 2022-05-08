@@ -2,7 +2,7 @@
 2. [Install **Docker Engine** on Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 3. [Introduction au **BGP**](https://youtu.be/qUODcz5aixE)
 4. [Основы **BGP** за 7 минут](https://www.youtube.com/watch?v=EVYagz5ZeiA)
-5. [Сети для самых маленьких. Выпуск восьмой. BGP](https://www.youtube.com/watch?v=xjEV8I7Aowo)
+5. [Сети для самых маленьких #8 **BGP**](https://www.youtube.com/watch?v=xjEV8I7Aowo)
 5. [Understanding **BGP** by Viatto](https://youtube.com/playlist?list=PLpEISVZyq1DqA5pgMpek-Lsdb5hUjOaky)
 6. [Introduction to **FRRouting**](https://youtu.be/NxP9lBvoawE)
 7. [Ahmad Nadeem: GNS3 FRRouting Using Docker Platform](https://www.youtube.com/watch?v=D4nk5VSUelg) _(Which came first: the chicken or the egg?)_
