@@ -6,7 +6,7 @@
 
 **[Docker](https://www.docker.com/)** is a software framework for building, running, and managing containers.
 
-**[AS](https://en.wikipedia.org/wiki/Autonomous_system_(Internet))** (Autonomous Systems) is a large network or group of networks with a single routing policy.
+**[AS](https://en.wikipedia.org/wiki/Autonomous_system_(Internet))** (Autonomous Systems) is a large network or group of networks managed by a single entity or organization.
 
 **[BGP](https://en.wikipedia.org/wiki/Border_Gateway_Protocol)** (Border Gateway Protocol) is a protocol designed to exchange routing and reachability information among autonomous systems (AS) on the Internet.
 
