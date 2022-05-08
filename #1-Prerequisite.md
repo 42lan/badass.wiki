@@ -39,7 +39,7 @@ VM > Network > Adapter 1 > Advanced > Port Forwarding > ssh:tcp::4242::22
 
 # VirtualBox Guest Additions
 
-## Install VirtualBox Guest Additions
+## Install Guest Additions
 Insert **Guest Addition CD Image** on `Devices` tab
 ```shell
 sudo /media/badass/VBox_GAs_6.1.32/VBoxLinuxAdditions.run
