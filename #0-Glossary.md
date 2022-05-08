@@ -6,7 +6,7 @@
 
 **[Docker](https://www.docker.com/)** is a software framework for building, running, and managing containers.
 
-*BGP**
+**BGP**
 
 **MP-BGP**
 
