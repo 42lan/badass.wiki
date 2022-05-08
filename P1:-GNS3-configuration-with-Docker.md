@@ -1,4 +1,5 @@
 # Pull and build Docker images
+Execute the script to pull `alpine:latest` used for hosts and build customized image `router_sucho` (from `frrouting/frr:latest`) for router.
 ```shell
 cd p1
 ./build_images.sh
