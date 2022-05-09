@@ -9,3 +9,4 @@
    - [Introduction](https://www.youtube.com/watch?v=D4nk5VSUelg)
    - [**VXLANs**](https://www.youtube.com/watch?v=u1ka-S6F9UI)
    - [**GEVPN**](https://www.youtube.com/watch?v=Ek7kFDwUJBM)
+8. [Architecture **Leaf-Spine**](https://community.fs.com/fr/blog/leaf-spine-with-fs-com-switches.html)
