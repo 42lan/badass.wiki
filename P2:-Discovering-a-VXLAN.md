@@ -165,7 +165,7 @@ Once all nodes are up, run auxiliary console on both routers `router_sucho-1` an
 
 
 ***
-**VNI** - Virtual Network Identifier
+**VNI** - Virtual Network Identifier (for VXLAN)
 
 
 ***
