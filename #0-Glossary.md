@@ -24,6 +24,8 @@
 
 **NLRI**
 
+**OSPF**
+
 **Route reflection router**
 
 **Spine**
