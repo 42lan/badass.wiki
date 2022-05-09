@@ -2,7 +2,8 @@
 - vtep
 - vni
 
-## RR 
+## RR (Route Reflector)
+- in progress; https://networklessons.com/bgp/bgp-route-reflector
 
 ## l2vpn evpn
 
