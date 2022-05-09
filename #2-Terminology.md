@@ -6,8 +6,6 @@
 
 ## l2vpn evpn
 
-## ICMP
-
 ## OSPF (ref: [https://www.youtube.com/watch?v=pvuaoJ9YzoI](https://www.youtube.com/watch?v=pvuaoJ9YzoI))
 
 - OSPF is one of the Link State Dynamic Protocol. But before, what is Link State Dynamic Protocol?
