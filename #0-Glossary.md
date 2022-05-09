@@ -8,9 +8,9 @@
 
 **[AS](https://en.wikipedia.org/wiki/Autonomous_system_(Internet))** (Autonomous Systems) is a large network or group of networks that are  managed, controlled and supervised by a single entity or organization.
 
-**[VLAN](https://en.wikipedia.org/wiki/Virtual_LAN)** (Virtual LAN)
+**[VLAN](https://en.wikipedia.org/wiki/Virtual_LAN)** (Virtual LAN) is a virtual local area network (same as a physical LAN), allowing end users to be grouped together even if they are not on the same physical network. 
 
-**[VXLAN](https://en.wikipedia.org/wiki/Virtual_Extensible_LAN)** (Virtual Extensible LAN)
+**[VXLAN](https://en.wikipedia.org/wiki/Virtual_Extensible_LAN)** (Virtual eXtensible LAN)
 
 **[BGP](https://en.wikipedia.org/wiki/Border_Gateway_Protocol)** (Border Gateway Protocol) is a protocol designed to exchange routing and reachability information among autonomous systems (AS) on the Internet.
 
