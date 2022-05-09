@@ -8,8 +8,11 @@
 
 **[AS](https://en.wikipedia.org/wiki/Autonomous_system_(Internet))** (Autonomous Systems) is a large network or group of networks that are  managed, controlled and supervised by a single entity or organization.
 
-**[BGP](https://en.wikipedia.org/wiki/Border_Gateway_Protocol)** (Border Gateway Protocol) is a protocol designed to exchange routing and reachability information among autonomous systems (AS) on the Internet.
+**VLAN**
 
+**VXLAN**
+
+**[BGP](https://en.wikipedia.org/wiki/Border_Gateway_Protocol)** (Border Gateway Protocol) is a protocol designed to exchange routing and reachability information among autonomous systems (AS) on the Internet.
 
 **MP-BGP**
 
