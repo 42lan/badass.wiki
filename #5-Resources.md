@@ -10,3 +10,4 @@
    - [**VXLANs**](https://www.youtube.com/watch?v=u1ka-S6F9UI)
    - [**GEVPN**](https://www.youtube.com/watch?v=Ek7kFDwUJBM)
 8. [Architecture **Leaf-Spine**](https://community.fs.com/fr/blog/leaf-spine-with-fs-com-switches.html)
+9. [What is **Spine-Leaf** Architecture?](https://www.arubanetworks.com/faq/what-is-spine-leaf-architecture/)
