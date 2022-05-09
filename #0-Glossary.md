@@ -8,7 +8,7 @@
 
 **[AS](https://en.wikipedia.org/wiki/Autonomous_system_(Internet))** (Autonomous Systems) is a large network or group of networks that are  managed, controlled and supervised by a single entity or organization.
 
-**[VLAN](https://en.wikipedia.org/wiki/Virtual_LAN)** (Virtual LAN) is a virtual local area network (same as a physical LAN), allowing end users to be grouped together even if they are not on the same physical network. 
+**[VLAN](https://en.wikipedia.org/wiki/Virtual_LAN)** (Virtual LAN) is a virtual local area network (same as a physical LAN), allowing end users to be grouped together even if they are not on the same physical network. One of the main purpose of VLAN is to decrease the broadcast area.
 
 **[VXLAN](https://en.wikipedia.org/wiki/Virtual_Extensible_LAN)** (Virtual eXtensible LAN)
 
