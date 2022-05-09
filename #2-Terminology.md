@@ -5,7 +5,7 @@
 ## RR (Route Reflector)
 - in progress; https://networklessons.com/bgp/bgp-route-reflector
 
-## l2vpn evpn
+## l2vpn evpn (Layer 2 VPN, Ethernet VPN)
 
 ## OSPF (ref: [https://www.youtube.com/watch?v=pvuaoJ9YzoI](https://www.youtube.com/watch?v=pvuaoJ9YzoI))
 
