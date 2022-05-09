@@ -26,7 +26,7 @@
 
 **OSPF**
 
-**Route reflection router**
+**[Route reflection router](https://fr.wikipedia.org/wiki/Route_reflector)** ([2](https://networklessons.com/bgp/bgp-route-reflector)) is one method to get rid of the full-mesh of IBGP peers.
 
 **Spine**
 
