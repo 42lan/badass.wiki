@@ -48,9 +48,9 @@ GNS3 > Control > Start/Resume all nodes
 > </details>
 </details>
 
-# Configuration of Spine router
-Run auxiliary console on router `router_sucho-1`
+Once all nodes are up, run auxiliary console on routers `router_sucho-1`, `router_sucho-2`, `router_sucho-3` and `router_sucho-4`.
 
+# Configuration of Spine router
 <details>
 <summary>View details</summary>
 
@@ -102,7 +102,6 @@ Run auxiliary console on router `router_sucho-1`
 </details>
 
 # Configuration of Leaf routers
-Once all nodes are up, run auxiliary console on routers `router_sucho-2`, `router_sucho-3` and `router_sucho-4`.
 <details>
 <summary>View details</summary>
 
