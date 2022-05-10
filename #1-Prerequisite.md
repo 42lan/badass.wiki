@@ -25,18 +25,6 @@ VM > Settings > Display > Screen > Video Memory > 128 MB
 ```
 </details>
 
-# Prerequisite packages
-Install prerequisite packages
-```shell
-sudo apt-get install -y gcc git make openssh-server perl
-```
-
-# Enable port forwarding
-```
-VM > Network > Adapter 1 > Attached to > NAT
-VM > Network > Adapter 1 > Advanced > Port Forwarding > ssh:tcp::4242::22
-```
-
 # VirtualBox Guest Additions
 
 ## Install Guest Additions
@@ -57,6 +45,19 @@ VM > Devices > Shared Clipboard > Bidirectional
 VM > View > Virtual Screen 1 > Resize to 1920x1200
 VM > View > Virtual Screen 1 > Scale to 100% 
 ```
+
+# Prerequisite packages
+Install prerequisite packages
+```shell
+sudo apt-get install -y gcc git make openssh-server perl
+```
+
+# Enable port forwarding
+```
+VM > Network > Adapter 1 > Attached to > NAT
+VM > Network > Adapter 1 > Advanced > Port Forwarding > ssh:tcp::4242::22
+```
+
 
 # Installation of required software
 Run the script `run.sh` located in root directory to install prerequisites for this project: **GNS3** and **Docker**
