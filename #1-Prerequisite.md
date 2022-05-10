@@ -6,6 +6,7 @@ curl -LO http://ftp.free.fr/mirrors/ftp.xubuntu.com/releases/22.04/release/xubun
 Configure the VM to high possible
 <details>
 <summary>1. Base memory</summary>
+
 ```
 VM > Settings > System > Motherboard > Base Memory > 7372 MB
 ```
