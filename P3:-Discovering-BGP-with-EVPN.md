@@ -43,7 +43,7 @@ GNS3 > Control > Start/Resume all nodes
 > Attribute the IP address to the `eth0` interface of `host_sucho-1`
 > ```shell
 > ip address add 20.1.1.3/24 dev eth0
-> ip address show eth1
+> ip address show eth0
 > ```
 > </details>
 </details>
