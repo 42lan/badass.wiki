@@ -41,7 +41,7 @@ VM > Devices > Shared Clipboard > Bidirectional
 ```
 
 ## Resize the virtual screen
-/!\ Do not scale Virtual screen (>100%) which may freeze the session
+`/!\` Do not scale Virtual screen (>100%) which may freeze the session
 ```
 VM > View > Virtual Screen 1 > Resize to 1920x1200
 VM > View > Virtual Screen 1 > Scale to 100% 
