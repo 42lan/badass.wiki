@@ -11,6 +11,31 @@ docker images
 
 # Import GNS3 Project
 <details>
+<summary>Add Docker images into GNS3</summary>
+
+```
+GNS3 > Preferences > Docker > Docker containers > New > Existing image
+```
+> <details>
+> <summary>host_sucho</summary><br>
+> 
+> ```
+> Image    : alpine
+> Name     : router_sucho
+> Adapters : 4
+> ```
+> </details>
+> <details>
+> <summary>router_sucho</summary><br>
+> 
+> ```
+> Image    : router_sucho (build from frrouting/frr by ./p1/build_images.sh)
+> Name     : router_sucho
+> Adapters : 4
+> ```
+> </details>
+</details>
+<details>
 <summary>Import the project</summary>
 
 ```
