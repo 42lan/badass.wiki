@@ -33,6 +33,9 @@ GNS3 > Preferences > Docker > Docker containers > New > Existing image
 > Name     : router_sucho
 > Adapters : 4
 > ```
+> ```
+> GNS3 > Preferences > Docker > Docker containers > router_sucho > Edit > Symbol > Browse > route_switch_processor
+> ```
 > </details>
 </details>
 <details>
