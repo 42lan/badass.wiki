@@ -12,5 +12,5 @@
 8. [Architecture **Leaf-Spine**](https://community.fs.com/fr/blog/leaf-spine-with-fs-com-switches.html)
 9. [What is **Spine-Leaf** Architecture?](https://www.arubanetworks.com/faq/what-is-spine-leaf-architecture/)
 11. [BGP Listen Range](https://www.rogerperkin.co.uk/bgp/bgp-listen-range-command/)
-12. [BGP: Border Gateway Protocol - Computerphile](https://www.youtube.com/watch?v=O6tCoD5c_U0)
-13. [Why Did Facebook Go Down? - Computerphile](https://youtu.be/Bie32IZlMtY)
+12. [Computerphile | BGP: Border Gateway Protocol](https://www.youtube.com/watch?v=O6tCoD5c_U0)
+13. [Computerphile | Why Did Facebook Go Down?](https://youtu.be/Bie32IZlMtY)
